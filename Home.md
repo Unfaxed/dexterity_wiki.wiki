@@ -1,1 +1,55 @@
-Welcome to the dexterity_wiki wiki!
+Welcome to the Dexterity wiki! If you have any questions, please reach out in the [discord](https://discord.gg/yx9hUByTzq) server!
+
+## Commands list
+
+Dexterity's main command is /dex, with aliases /d and /dexterity. To access any command, a player first needs to have the `dexterity.command` permission.
+
+Each command can have parameters and flags. Parameters are formatted as `key=value` when typing the command, and a flag is simply typed as-is. For example, to move a selected display to your exact (decimal) position, you could use `/d move -here -continuous`. As another example, to set the rotation of a display to 20 degrees yaw and 40 degrees pitch, you could use `/d rotate -set yaw=20 pitch=40`. The order is irrelevant when typing in flags and parameters. If there is a command argument that is typed without the name of a parameter, its position will be used to determine what the value represents. For example, just typing `/d rotate 20` will increase the selection's yaw by 20 degrees, because no `pitch` or `-set` is sent. All flags and parameters will be shown in the tab-list as you type the command.
+
+| Command & Aliases | Permission | Description | Flags | Parameters |
+| - | - | - | - | - |
+| /d align | dexterity.command.move | Align the selection to the nearest whole block | None | None |
+| /d clone | dexterity.command.clone | Copy a display or selection and move it elsewhere | `-nofollow`: Do not move the clone with the player<br>`-merge`: Hard-merge the clone to the previous selection when finished | None |
+| /d consolidate [material] | dexterity.command.consolidate | Combine adjacent block displays to cut down on lag | None | None |
+| /d convert<br>/d conv | dexterity.command.convert | Convert the blocks in the selected region to block displays | None | None |
+| /d deconvert<br>/d restore | dexterity.command.deconvert | Convert the selected block displays back into blocks | None | None |
+| /d deselect<br>/d desel<br>/d clear | dexterity.command | Clear the selected locations | None | None |
+| /d glow \<color\> | dexterity.command.glow | Set the glow color for the selection | `-propegate`: Set the glow for all sub-displays | None |
+| /d help<br>/d ? | dexterity.command | Show a list of all commands | None | `page`: Page number |
+| /d highlight<br>/d h | dexterity.command | Temporarily highlight the selection | None | None |
+| /d list | dexterity.command.list | Show a list of all saved displays | None | `page`: Page number |
+| /d mask \<material\> | dexterity.command | Only select a specified type | `-none`: Disable the mask | None |
+| /d merge \<parent\> | dexterity.command.merge | Merge the selection into a saved display | None | None |
+| /d move<br>/d m | dexterity.command.move | Translate a display or selection to a new location | `-here`: Teleport to your location<br>`-continuous`: Do not round to the nearest block | `x`/`y`/`z`: Displacement in x, y, or z axis respectively<br>`up`/`east`/`north`/<br>`down`/`west`/`south`: Displacement in cardinal direction respectively |
+| /d name<br>/d save<br>/d rename<br>/d label | dexterity.command.save | Save a display or change its label | None | None |
+| /d pos1<br>/d pos2 | dexterity.command | Set position 1 or position 2 to your location | None | None |
+| /d recenter | dexterity.command.recenter | Set the center of rotation to your location. Also used for a rider's eye location. | `-continuous`: Do not round to the nearest block | None |
+| /d redo | dexterity.command | Redo an undone edit | None | `count`: The number of edits to redo |
+| /d remove [label] | dexterity.command.remove | Delete a display or selection | None | None |
+| /d replace [from] [to]<br> /d rep [from] [to] | dexterity.command.replace | Replace a block type in selection | None | None |
+| /d rotate \<y\> [pitch] [roll] [yaw] [x] [z]<br>/d r | dexterity.command.rotate | Rotate a display or selection | `-set`: Set to the entered rotation instead of aggregation<br>`-reset`: Reset to zero rotation | `pitch`/`yaw`/`roll`: Rotate around a relative axis in degrees<br>`x`/`y`/`z`: Rotate around an absolute axis in degrees |
+| /d scale [size]<br>/d s [size] | dexterity.command.scale | Set the size of the display or selection | `-set`: Reset to the entered scale | `x`/`y`/`z`: Skew the scale for a particular (relative) axis |
+| /d select \<label\><br>/d sel \<label\>| dexterity.command | Select a named display | None | None |
+| /d undo<br>/d u | dexterity.command | Undo the last edit | None | `count`: The number of edits to undo |
+| /d unmerge | dexterity.command.merge | Make the selected sub-display independent | None | None |
+| /d unsave [display] | dexterity.command.save | Convert a saved display into normal block displays | None | None |
+| /d wand | dexterity.command | Get a Dexterity wand that only selects block displays | None | None |
+| <img width="600"> |||||
+
+## Permissions
+
+`dexterity.build`: Ability to place or break a block display and click with the w/e wand.
+`dexterity.admin`: Access to debug commands or actions that should only be given to admins.
+
+
+## API
+
+Dexterity has a built-in API that can do everything the commands can do and beyond. To get started, access the API instance with:
+
+```
+DexterityAPI dexterity = Dexterity.getAPI();
+```
+
+Generally, it is recommended to use the in-game commands to build your Dexterity displays, then use `/d save \<label\>` to give them a name. You can then use `DexterityAPI#getDisplay(String label)` to get a `DexterityDisplay` that you can then manipulate or add animations to.
+
+See the javadocs [here](https://standardproton.github.io/dexterity_wiki)!
