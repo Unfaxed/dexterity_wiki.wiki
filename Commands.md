@@ -38,3 +38,16 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 
 `dexterity.build`: Ability to place or break a block display and click with the w/e wand.
 `dexterity.admin`: Access to debug commands or actions that should only be given to admins.
+
+
+## API
+
+Dexterity has a built-in API that can do everything the commands can do and beyond. To get started, access the API instance with:
+
+```
+DexterityAPI dexterity = Dexterity.getAPI();
+```
+
+Generally, it is recommended to use the in-game commands to build your Dexterity displays, then use `/d save \<label\>` to give them a name. You can then use `DexterityAPI#getDisplay(String label)` to get a `DexterityDisplay` that you can then manipulate or add animations to.
+
+See the javadocs [here](https://standardproton.github.io/dexterity_wiki)!
