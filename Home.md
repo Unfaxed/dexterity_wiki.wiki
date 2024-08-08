@@ -1,6 +1,6 @@
 Welcome to the Dexterity wiki! If you have any questions, please reach out in the [discord](https://discord.gg/yx9hUByTzq) server!
 
-## Commands list
+# Commands list
 
 Dexterity's main command is /dex, with aliases /d and /dexterity. To access any command, a player first needs to have the `dexterity.command` permission.
 
@@ -14,7 +14,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d convert<br>/d conv | dexterity.command.convert | Convert the blocks in the selected region to block displays | None | None |
 | /d deconvert<br>/d restore | dexterity.command.deconvert | Convert the selected block displays back into blocks | None | None |
 | /d deselect<br>/d desel<br>/d clear | dexterity.command | Clear the selected locations | None | None |
-| /d glow \<color\> | dexterity.command.glow | Set the glow color for the selection | `-propegate`: Set the glow for all sub-displays | None |
+| /d glow \<color\> | dexterity.command.glow | Set the glow color for the selection | None | None |
 | /d help<br>/d ? | dexterity.command | Show a list of all commands | None | `page`: Page number |
 | /d highlight<br>/d h | dexterity.command | Temporarily highlight the selection | None | None |
 | /d list | dexterity.command.list | Show a list of all saved displays | None | `page`: Page number |
@@ -31,19 +31,17 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d scale [size]<br>/d s [size] | dexterity.command.scale | Set the size of the display or selection | `-set`: Reset to the entered scale | `x`/`y`/`z`: Skew the scale for a particular (relative) axis |
 | /d select \<label\><br>/d sel \<label\>| dexterity.command | Select a named display | None | None |
 | /d undo<br>/d u | dexterity.command | Undo the last edit | None | `count`: The number of edits to undo |
-| /d unmerge | dexterity.command.merge | Make the selected sub-display independent | None | None |
 | /d unsave [display] | dexterity.command.save | Convert a saved display into normal block displays | None | None |
-| /d wand | dexterity.command | Get a Dexterity wand that only selects block displays | None | None |
-| <img width="600"> |||||
+| /d wand<br><img width="600"> | dexterity.command | Get a Dexterity wand that only selects block displays | None | None |
 
-## Permissions
+# Permissions
 
 `dexterity.build`: Ability to place or break a block display and click with the w/e wand.
 
 `dexterity.admin`: Access to debug commands or actions that should only be given to admins.
 
 
-## API
+# API
 
 Dexterity has a built-in API that can do everything the commands can do and beyond. To get started, access the API instance with:
 
