@@ -10,7 +10,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | - | - | - | - | - |
 | /d align | dexterity.command.move | Align the selection to the nearest whole block | None | None |
 | /d clone | dexterity.command.clone | Copy a display or selection and move it elsewhere | `-nofollow`: Do not move the clone with the player<br>`-merge`: Hard-merge the clone to the previous selection when finished | None |
-| /d consolidate [material] | dexterity.command.consolidate | Combine adjacent block displays to cut down on lag | None | None |
+| /d consolidate [material] | dexterity.command.consolidate | Combine adjacent block displays to reduce the number of entities used | None | None |
 | /d convert<br>/d conv | dexterity.command.convert | Convert the blocks in the selected region to block displays | None | None |
 | /d deconvert<br>/d restore | dexterity.command.deconvert | Convert the selected block displays back into blocks | None | None |
 | /d deselect<br>/d desel<br>/d clear | dexterity.command | Clear the selected locations | None | None |
@@ -23,7 +23,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d move<br>/d m | dexterity.command.move | Translate a display or selection to a new location | `-here`: Teleport to your location<br>`-continuous`: Do not round to the nearest block | `x`/`y`/`z`: Displacement in x, y, or z axis respectively<br>`up`/`east`/`north`/<br>`down`/`west`/`south`: Displacement in cardinal direction respectively |
 | /d name<br>/d save<br>/d rename<br>/d label | dexterity.command.save | Save a display or change its label | None | None |
 | /d pos1<br>/d pos2 | dexterity.command | Set position 1 or position 2 to your location | None | None |
-| /d recenter | dexterity.command.recenter | Set the center of rotation to your location. Also used for a rider's eye location. | `-continuous`: Do not round to the nearest block | None |
+| /d recenter | dexterity.command.recenter | Set the center of rotation to your location. | `-continuous`: Do not round to the nearest block | None |
 | /d redo | dexterity.command | Redo an undone edit | None | `count`: The number of edits to redo |
 | /d remove [label] | dexterity.command.remove | Delete a display or selection | None | None |
 | /d replace [from] [to]<br> /d rep [from] [to] | dexterity.command.replace | Replace a block type in selection | None | None |
