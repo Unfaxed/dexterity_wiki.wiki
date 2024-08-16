@@ -10,6 +10,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | - | - | - | - | - |
 | /d align | dexterity.command.move | Align the selection to the nearest whole block | None | None |
 | /d clone | dexterity.command.clone | Copy a display or selection and move it elsewhere | `-nofollow`: Do not move the clone with the player<br>`-merge`: Hard-merge the clone to the previous selection when finished | None |
+| /d command<br>/d cmd<br>/d command add \<command\><br>/d command remove<br>/d command list | dexterity.command.cmd | Add or remove commands to run when a saved display is clicked | `-player`: Have the player run the command | `permission`: Optional additional permission required by player |
 | /d consolidate [material] | dexterity.command.consolidate | Combine adjacent block displays to reduce the number of entities used | None | None |
 | /d convert<br>/d conv | dexterity.command.convert | Convert the blocks in the selected region to block displays | None | None |
 | /d deconvert<br>/d restore | dexterity.command.deconvert | Convert the selected block displays back into blocks | None | None |
@@ -35,6 +36,10 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d wand<br><img width="600"> | dexterity.command | Get a Dexterity wand that only selects block displays | None | None |
 
 # Permissions
+
+`dexterity.click`: Required for the engine to calculate whether a player clicked a display (such as if there are commands attached to it)
+
+`dexterity.maxvolume.#`: Replace `#` with a number to set a maximum volume or entity count that is lower than the configured maximum limit.
 
 `dexterity.build`: Ability to place or break a block display and click with the w/e wand.
 
