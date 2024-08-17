@@ -4,13 +4,13 @@ Welcome to the Dexterity wiki! If you have any questions, please reach out in th
 
 Dexterity's main command is /dex, with aliases /d and /dexterity. To access any command, a player first needs to have the `dexterity.command` permission.
 
-Each command can have parameters and flags. Parameters are formatted as `key=value` when typing the command, and a flag is simply typed as-is. For example, to move a selected display to your exact (decimal) position, you could use `/d move -here -continuous`. As another example, to set the rotation of a display to 20 degrees yaw and 40 degrees pitch, you could use `/d rotate -set yaw=20 pitch=40`. The order is irrelevant when typing in flags and parameters. If there is a command argument that is typed without the name of a parameter, its position will be used to determine what the value represents. For example, just typing `/d rotate 20` will increase the selection's yaw by 20 degrees, because no `pitch` or `-set` is sent. All flags and parameters will be shown in the tab-list as you type the command.
+Each command can have parameters and flags. Parameters are formatted as `key=value` when typing the command, and a flag is simply typed as-is. For example, to reset the rotation of a display to 20 degrees yaw and 40 degrees pitch, you could use `/d rotate -reset yaw=20 pitch=40`. The order is irrelevant when typing in flags and parameters. If there is a command argument that is typed without the name of a parameter, its position will be used to determine what the value represents. For example, just typing `/d rotate 20` will increase the selection's yaw by 20 degrees, because no other flags or parameters are sent. Flags and parameters are shown in the tab list when you type the command.
 
 | Command & Aliases | Permission | Description | Flags | Parameters |
 | - | - | - | - | - |
 | /d align | dexterity.command.move | Align the selection to the nearest whole block | None | None |
-| /d clone | dexterity.command.clone | Copy a display or selection and move it elsewhere | `-nofollow`: Do not move the clone with the player<br>`-merge`: Hard-merge the clone to the previous selection when finished | None |
-| /d command<br>/d cmd<br>/d command add \<command\><br>/d command remove<br>/d command list | dexterity.command.cmd | Add or remove commands to run when a saved display is clicked | `-player`: Have the player run the command | `permission`: Optional additional permission required by player |
+| /d clone | dexterity.command.clone | Copy a display or selection and move it elsewhere | `-nofollow`: Do not move the clone with the player<br>`-merge`: Merge the clone to the previous selection when finished | None |
+| /d command \<add|list|remove\><br>/d cmd | dexterity.command.cmd | Add or remove commands to run when a saved display is clicked | `-player`: Have the player run the command | `permission`: Optional additional permission required by player |
 | /d consolidate [material] | dexterity.command.consolidate | Combine adjacent block displays to reduce the number of entities used | None | None |
 | /d convert<br>/d conv | dexterity.command.convert | Convert the blocks in the selected region to block displays | None | None |
 | /d deconvert<br>/d restore | dexterity.command.deconvert | Convert the selected block displays back into blocks | None | None |
@@ -18,6 +18,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d glow \<color\> | dexterity.command.glow | Set the glow color for the selection | None | None |
 | /d help<br>/d ? | dexterity.command | Show a list of all commands | None | `page`: Page number |
 | /d highlight<br>/d h | dexterity.command | Temporarily highlight the selection | None | None |
+| /d info | dexterity.command | Show the number of entities in selection | None | None |
 | /d list | dexterity.command.list | Show a list of all saved displays | None | `page`: Page number |
 | /d mask \<material\> | dexterity.command | Only select a specified type | `-none`: Disable the mask | None |
 | /d merge \<parent\> | dexterity.command.merge | Merge the selection into a saved display | None | None |
@@ -27,7 +28,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d recenter | dexterity.command.recenter | Set the center of rotation to your location. | `-continuous`: Do not round to the nearest block | None |
 | /d redo | dexterity.command | Redo an undone edit | None | `count`: The number of edits to redo |
 | /d remove [label] | dexterity.command.remove | Delete a display or selection | None | None |
-| /d replace [from] [to]<br> /d rep [from] [to] | dexterity.command.replace | Replace a block type in selection | None | None |
+| /d replace \<from\> \<to\><br> /d rep \<from\> \<to\> | dexterity.command.replace | Replace a block type in selection | None | None |
 | /d rotate \<y\> [pitch] [roll] [yaw] [x] [z]<br>/d r | dexterity.command.rotate | Rotate a display or selection | `-set`: Set to the entered rotation instead of aggregation<br>`-reset`: Reset to zero rotation | `pitch`/`yaw`/`roll`: Rotate around a relative axis in degrees<br>`x`/`y`/`z`: Rotate around an absolute axis in degrees |
 | /d scale [size]<br>/d s [size] | dexterity.command.scale | Set the size of the display or selection | `-set`: Reset to the entered scale | `x`/`y`/`z`: Skew the scale for a particular (relative) axis |
 | /d select \<label\><br>/d sel \<label\>| dexterity.command | Select a named display | None | None |
