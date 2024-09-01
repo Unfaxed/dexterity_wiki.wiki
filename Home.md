@@ -19,7 +19,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d glow \<color\> | dexterity.command.glow | Set the glow color for the selection | None | None |
 | /d help<br>/d ? | dexterity.command | Show a list of all commands | None | `page`: Page number |
 | /d highlight<br>/d h | dexterity.command | Temporarily highlight the selection | None | None |
-| /d info | dexterity.command | Show the number of entities in selection | None | None |
+| /d info<br>/d i | dexterity.command | Show the number of entities in selection | None | None |
 | /d list | dexterity.command.list | Show a list of all saved displays | None | `page`: Page number |
 | /d mask \<material\> | dexterity.command | Only select a specified type | `-none`: Disable the mask | None |
 | /d merge \<parent\> | dexterity.command.merge | Merge the selection into a saved display | None | None |
@@ -29,9 +29,9 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d recenter | dexterity.command.recenter | Set the center of rotation to your location. | `-continuous`: Do not round to the nearest block | None |
 | /d redo | dexterity.command | Redo an undone edit | None | `count`: The number of edits to redo |
 | /d remove [label] | dexterity.command.remove | Delete a display or selection | None | None |
-| /d replace \<from\> \<to\><br> /d rep \<from\> \<to\> | dexterity.command.replace | Replace a block type in selection | None | None |
+| /d replace \<from\> \<to\><br> /d rep | dexterity.command.replace | Replace a block type in selection | None | None |
 | /d rotate \<y\> [pitch] [roll] [yaw] [x] [z]<br>/d r | dexterity.command.rotate | Rotate a display or selection | `-set`: Set to the entered rotation instead of aggregation<br>`-reset`: Reset to zero rotation | `pitch`/`yaw`/`roll`: Rotate around a relative axis in degrees<br>`x`/`y`/`z`: Rotate around an absolute axis in degrees |
-| /d scale [size]<br>/d s [size] | dexterity.command.scale | Set the size of the display or selection | `-set`: Reset to the entered scale | `x`/`y`/`z`: Skew the scale for a particular (relative) axis |
+| /d scale [size]<br>/d s | dexterity.command.scale | Set the size of the display or selection | `-set`: Reset to the entered scale | `x`/`y`/`z`: Skew the scale for a particular (relative) axis |
 | /d select \<label\><br>/d sel \<label\>| dexterity.command | Select a named display | None | None |
 | /d undo<br>/d u | dexterity.command | Undo the last edit | None | `count`: The number of edits to undo |
 | /d unsave [display] | dexterity.command.save | Convert a saved display into normal block displays | None | None |
