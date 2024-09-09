@@ -18,7 +18,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d deselect<br>/d desel<br>/d clear | dexterity.command | Clear the selected locations | None | None |
 | /d glow \<color\> | dexterity.command.glow | Set the glow color for the selection | None | None |
 | /d help<br>/d ? | dexterity.command | Show a list of all commands | None | `page`: Page number |
-| /d highlight<br>/d h | dexterity.command | Temporarily highlight the selection | None | None |
+| /d highlight<br>/d h | dexterity.command.highlight | Temporarily highlight the selection | None | None |
 | /d info<br>/d i | dexterity.command | Show the number of entities in selection | None | None |
 | /d list | dexterity.command.list | Show a list of all saved displays | None | `page`: Page number |
 | /d mask \<material\> | dexterity.command | Only select a specified type | `-none`: Disable the mask | None |
@@ -35,7 +35,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d select \<label\><br>/d sel \<label\>| dexterity.command | Select a named display | None | None |
 | /d undo<br>/d u | dexterity.command | Undo the last edit | None | `count`: The number of edits to undo |
 | /d unsave [display] | dexterity.command.save | Convert a saved display into normal block displays | None | None |
-| /d wand<br><img width="600"> | dexterity.command | Get a Dexterity wand that only selects block displays | None | None |
+| /d wand<br><img width="600"> | dexterity.command.wand | Get a Dexterity wand that only selects block displays | None | None |
 
 # Permissions
 
