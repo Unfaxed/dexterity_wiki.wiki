@@ -28,7 +28,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d pos1<br>/d pos2 | dexterity.command | Set position 1 or position 2 to your location | None | None |
 | /d recenter | dexterity.command.recenter | Set the center of rotation to your location. | `-continuous`: Do not round to the nearest block | None |
 | /d redo | dexterity.command | Redo an undone edit | None | `count`: The number of edits to redo |
-| /d reload | dexterity.command | Reload the config and language values | None | None |
+| /d reload | dexterity.admin | Reload the config and language values | None | None |
 | /d remove [label] | dexterity.command.remove | Delete a display or selection | None | None |
 | /d replace \<from\> \<to\><br> /d rep | dexterity.command.replace | Replace a block type in selection | None | None |
 | /d rotate \<y\> [pitch] [roll] [yaw] [x] [z]<br>/d r | dexterity.command.rotate | Rotate a display or selection | `-set`: Set to the entered rotation instead of aggregation<br>`-reset`: Reset to zero rotation | `pitch`/`yaw`/`roll`: Rotate around a relative axis in degrees<br>`x`/`y`/`z`: Rotate around an absolute axis in degrees |
