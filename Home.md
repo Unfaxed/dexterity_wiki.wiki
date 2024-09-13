@@ -58,6 +58,6 @@ Dexterity has a built-in API that can do everything the commands can do and beyo
 DexterityAPI dexterity = Dexterity.getAPI();
 ```
 
-Generally, it is recommended to use the in-game commands to build your Dexterity displays, then use `/d save <label>` to give them a name. You can then use `DexterityAPI#getDisplay(String label)` to get a `DexterityDisplay` that you can then manipulate or add animations to.
+Generally, it is recommended to use the in-game commands to build your Dexterity displays, then use `/d save <label>` to give them a name. You can then use `DexterityAPI#getDisplay(String label)` to get a `DexterityDisplay` that you can then manipulate or add animations to. Note that the API is in beta and can may have major changes between updates.
 
 See the javadocs [here](https://standardproton.github.io/dexterity_wiki/me/c7dev/dexterity/api/DexterityAPI.html)!
