@@ -33,6 +33,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d replace \<from\> \<to\><br> /d rep | dexterity.command.replace | Replace a block type in selection | None | None |
 | /d rotate \<y\> [pitch] [roll] [yaw] [x] [z]<br>/d r | dexterity.command.rotate | Rotate a display or selection | `-set`: Set to the entered rotation instead of aggregation<br>`-reset`: Reset to zero rotation | `pitch`/`yaw`/`roll`: Rotate around a relative axis in degrees<br>`x`/`y`/`z`: Rotate around an absolute axis in degrees |
 | /d scale [size]<br>/d s | dexterity.command.scale | Set the size of the display or selection | `-set`: Reset to the entered scale | `x`/`y`/`z`: Skew the scale for a particular (relative) axis |
+| /d schem \<import\|export> | Load or save a pre-built display | dexterity.command.schem<br>dexterity.command.schem.import<br>dexterity.command.schem.export | `overwrite`: Replace any existing file when exporting | `author`: Set a username to be credited for the work |
 | /d select \<label\><br>/d sel \<label\>| dexterity.command | Select a named display | None | None |
 | /d tile | dexterity.command.tile | Clone a selection a set number of times and arrange each in a line described by x, y, and z. | None | `count`: The number of clones to add to the selection<br>`x`/`y`/`z`: Positional difference for each new clone |
 | /d undo<br>/d u | dexterity.command | Undo the last edit | None | `count`: The number of edits to undo |
