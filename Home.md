@@ -9,9 +9,9 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | Command & Aliases | Permission | Description | Flags | Parameters |
 | - | - | - | - | - |
 | /d align | dexterity.command.move | Align the selection to the nearest whole block | None | None |
-| /d axis \<show\|set\|off\> | dexterity.command.axis | Show or set the internal axes of a selection (Advanced) | None | None |
+| /d axis \<show \|set \|off\> | dexterity.command.axis | Show or set the internal axes of a selection (Advanced) | None | None |
 | /d clone | dexterity.command.clone | Copy a display or selection and move it elsewhere | `-nofollow`: Do not move the clone with the player<br>`-merge`: Merge the clone to the previous selection when finished | None |
-| /d command \<add\|list\|remove\><br>/d cmd | dexterity.command.cmd<br>dexterity.command.cmd.console | Add or remove commands to run when a saved display is clicked | `-player`/`-p`: Have the player run the command<br>`-left_only`/`-l`: Execute only with left-click<br>`-right_only`/`-r`: Execute only with right-click | `permission`: Optional additional permission required by player |
+| /d command \<add \|list\| remove\><br>/d cmd | dexterity.command.cmd<br>dexterity.command.cmd.console | Add or remove commands to run when a saved display is clicked | `-player`/`-p`: Have the player run the command<br>`-left_only`/`-l`: Execute only with left-click<br>`-right_only`/`-r`: Execute only with right-click | `permission`: Optional additional permission required by player |
 | /d consolidate [material] | dexterity.command.consolidate | Combine adjacent block displays to reduce the number of entities used | None | None |
 | /d convert<br>/d conv | dexterity.command.convert | Convert the blocks in the selected region to block displays | None | None |
 | /d deconvert<br>/d restore | dexterity.command.deconvert | Convert the selected block displays back into blocks | None | None |
@@ -23,7 +23,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d list | dexterity.command.list | Show a list of all saved displays | None | `page`: Page number |
 | /d mask \<material\> | dexterity.command | Only select a specified type | `-none`: Disable the mask | None |
 | /d merge \<parent\> | dexterity.command.merge | Merge the selection into a saved display | None | None |
-| /d move<br>/d m | dexterity.command.move | Translate a display or selection to a new location | `-here`: Teleport to your location<br>`-continuous`: Do not round to the nearest block | `x`/`y`/`z`: Displacement in x, y, or z axis respectively<br>`rx`/`ry`/`rz`: Displacement in direction relevant to selection's rotational axes<br>`up`/`east`/`north`/<br>`down`/`west`/`south`: Displacement in cardinal direction respectively |
+| /d move<br>/d m | dexterity.command.move | Translate a display or selection to a new location | `-here`: Teleport to your location<br>`-continuous`: Do not round to the nearest block | `x`/`y`/`z`: Displacement in x, y, or z axis respectively<br>`rx`/`ry`/`rz`: Displacement in direction relative to selection's rotational axes<br>`up`/`east`/`north`/<br>`down`/`west`/`south`: Displacement in cardinal direction respectively |
 | /d name<br>/d save<br>/d rename<br>/d label | dexterity.command.save | Save a display or change its label | None | None |
 | /d pos1<br>/d pos2 | dexterity.command | Set position 1 or position 2 to your location | None | None |
 | /d recenter | dexterity.command.recenter | Set the center of rotation to your location. | `-continuous`: Do not round to the nearest block | None |
@@ -35,7 +35,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d scale [size]<br>/d s | dexterity.command.scale | Set the size of the display or selection | `-set`: Reset to the entered scale | `x`/`y`/`z`: Skew the scale for a particular (relative) axis |
 | /d schematic \<import\|export><br>/d schem | dexterity.command.schem<br>dexterity.command.schem.import<br>dexterity.command.schem.export | Load or save a pre-built display | `-overwrite`: Replace any existing file when exporting | `author`: Set a username to be credited for the work |
 | /d select \<label\><br>/d sel \<label\>| dexterity.command | Select a named display | None | None |
-| /d tile | dexterity.command.tile | Clone a selection a set number of times and arrange each in a line described by x, y, and z. | None | `count`: The number of clones to add to the selection<br>`x`/`y`/`z`: Positional difference for each new clone<br>`rx`/`ry`/`rz`: Positional difference for each clone in the direction relative to selection's rotational axes |
+| /d tile [count]<br>/d stack | dexterity.command.tile | Clone a selection a set number of times and arrange each in a line described by x, y, and z. | None | `count`: The number of clones to add to the selection<br>`x`/`y`/`z`: Positional difference for each new clone<br>`rx`/`ry`/`rz`: Positional difference for each clone in the direction relative to selection's rotational axes |
 | /d undo<br>/d u | dexterity.command | Undo the last edit | None | `count`: The number of edits to undo |
 | /d unsave [display] | dexterity.command.save | Convert a saved display into normal block displays | None | None |
 | /d wand<br><img width="600"> | dexterity.command.wand | Get a Dexterity wand that only selects block displays | None | None |
