@@ -9,9 +9,9 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | Command & Aliases | Permission | Description | Flags | Parameters |
 | - | - | - | - | - |
 | /d align | dexterity.command.move | Align the selection to the nearest whole block | None | None |
-| /d axis \<show \|set \|off\> | dexterity.command.axis | Show or set the internal axes of a selection (Advanced) | None | None |
+| /d axis \<show \| set \| off\> | dexterity.command.axis | Show or set the internal axes of a selection (Advanced) | None | None |
 | /d clone | dexterity.command.clone | Copy a display or selection and move it elsewhere | `-nofollow`: Do not move the clone with the player<br>`-merge`: Merge the clone to the previous selection when finished | None |
-| /d command \<add \|list\| remove\><br>/d cmd | dexterity.command.cmd<br>dexterity.command.cmd.console | Add or remove commands to run when a saved display is clicked | `-player`/`-p`: Have the player run the command<br>`-left_only`/`-l`: Execute only with left-click<br>`-right_only`/`-r`: Execute only with right-click | `permission`: Optional additional permission required by player |
+| /d command \<add \| list \| remove\><br>/d cmd | dexterity.command.cmd<br>dexterity.command.cmd.console | Add or remove commands to run when a saved display is clicked | `-player`/`-p`: Have the player run the command<br>`-left_only`/`-l`: Execute only with left-click<br>`-right_only`/`-r`: Execute only with right-click | `permission`: Optional additional permission required by player |
 | /d consolidate [material] | dexterity.command.consolidate | Combine adjacent block displays to reduce the number of entities used | None | None |
 | /d convert<br>/d conv | dexterity.command.convert | Convert the blocks in the selected region to block displays | None | None |
 | /d deconvert<br>/d restore | dexterity.command.deconvert | Convert the selected block displays back into blocks | None | None |
