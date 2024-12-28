@@ -77,4 +77,4 @@ See the javadocs [here](https://standardproton.github.io/dexterity_wiki/me/c7dev
 
 `/d debug:removetransformation`: Set the translation transformation to zero, different than the convention used by Dexterity (do not use unless you know what you what you are doing - use the command below to recover)
 
-`/d debug:resettransformation`: Restore the transformation convention used by Dexterity. This will not change the display visually, but will exchange transformation quaternions for entity yaw/pitch and reset the translation so that each block display is centered. This can also be used to set up block displays that were edited/created by other plugins or vanilla commands.
+`/d debug:resettransformation`: Restore the transformation convention used by Dexterity. This can be used to set up block displays that were edited/created by other plugins or vanilla commands. This will not change the display visually, but will exchange vanilla transformation rotations for entity yaw/pitch and reset the translation so that each block display is centered.
