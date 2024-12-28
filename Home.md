@@ -66,3 +66,15 @@ DexterityAPI dexterity = Dexterity.getAPI();
 Generally, it is recommended to use the in-game commands to build your Dexterity displays, then use `/d save <label>` to give them a name. You can then use `DexterityAPI#getDisplay(String label)` to get a `DexterityDisplay` that you can then manipulate or add animations to. Note that the API is in beta and can may have major changes between updates.
 
 See the javadocs [here](https://standardproton.github.io/dexterity_wiki/me/c7dev/dexterity/api/DexterityAPI.html)!
+
+### Debugging Commands: (Warning: There is no /d undo for any of these)
+
+`/d debug:centers`: Temporarily place a marker to show the calculated center of each entity in the selection
+
+`/d debug:testnear`: Test the click functionality by placing a marker at the surface of a block display that you are looking at
+
+`/d debug:kill`: Force-remove block display entities within a radius (Warning: No /d undo)
+
+`/d debug:removetransformation`: Set the translation transformation to zero, different than the convention used by Dexterity (do not use unless you know what you what you are doing - use the command below to recover)
+
+`/d debug:resettransformation`: Restore the transformation convention used by Dexterity. This will not change the display visually, but will exchange transformation quaternions for entity yaw/pitch and reset the translation so that each block display is centered. 
