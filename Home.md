@@ -44,16 +44,14 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 
 # Permissions
 
-`dexterity.click`: Required for the engine to calculate whether a player clicked a display (such as if there are commands attached to it)
-
-`dexterity.maxvolume.#`: Replace `#` with a number to set a maximum volume or entity count that is lower than the configured maximum limit.
-
-`dexterity.select.unowned`: Ability to select or edit a display that the player does not own
-
-`dexterity.build`: Ability to place or break a block display and click with the w/e wand.
-
-`dexterity.admin`: Access to debug commands or actions that should only be given to admins.
-
+| Permission | Description |
+| - | - |
+| `dexterity.click` | Required for the engine to calculate whether a player clicked a display (such as if there are commands attached to it) |
+| `dexterity.maxvolume.#` | Replace `#` with a number to set a maximum volume or entity count that is lower than the configured maximum limit. |
+| `dexterity.nocmddelay` | Exempt from the cooldown on the main /d command |
+| `dexterity.select.unowned` | Ability to select or edit a display that the player does not own |
+| `dexterity.build` | Ability to place or break a block display and click with the w/e wand. |
+| `dexterity.admin` | Access to debug commands, config reload, and other actions for administrators |
 
 # API
 
