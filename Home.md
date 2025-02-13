@@ -20,6 +20,7 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d help<br>/d ? | dexterity.command | Show a list of all commands | None | `page`: Page number |
 | /d highlight<br>/d h | dexterity.command.highlight | Temporarily highlight the selection | None | None |
 | /d info<br>/d i | dexterity.command | Show the number of entities in selection | None | None |
+| /d item | dexterity.command.item | Set the item you are holding to represent the display, where the whole display can be placed like a block. | None | None |
 | /d list | dexterity.command.list | Show a list of all saved displays | None | `page`: Page number |
 | /d mask \<material\> | dexterity.command | Only select a specified type | `-none`: Disable the mask | None |
 | /d merge \<parent\> | dexterity.command.merge | Merge the selection into a saved display | None | None |
