@@ -31,13 +31,13 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d recenter | dexterity.command.recenter | Set the center of rotation to your location. | `-continuous`: Do not round to the nearest block | None |
 | /d redo | dexterity.command | Redo an undone edit | None | `count`: The number of edits to redo |
 | /d reload | dexterity.admin | Reload the config and language values | None | None |
-| /d remove [label]<br>/d rm [label] | dexterity.command.remove | Delete a display or selection | None | None |
+| /d remove [label]<br>/d rm | dexterity.command.remove | Delete a display or selection | None | None |
 | /d replace \<from\> \<to\><br> /d rep | dexterity.command.replace | Replace a block type in selection | None | None |
 | /d rotate \<y\> [pitch] [roll] [yaw] [x] [z]<br>/d r | dexterity.command.rotate | Rotate a display or selection | `-set`: Set to the entered rotation instead of aggregation<br>`-reset`: Reset to zero rotation | `pitch`/`yaw`/`roll`: Rotate around a relative axis in degrees<br>`x`/`y`/`z`: Rotate around an absolute axis in degrees |
 | /d scale [size]<br>/d s | dexterity.command.scale | Set the size of the display or selection | `-set`: Reset to the entered scale | `x`/`y`/`z`: Skew the scale for a particular (relative) axis |
 | /d schematic \<import\|export><br>/d schem | dexterity.command.schem<br>dexterity.command.schem.import<br>dexterity.command.schem.export | Load or save a pre-built display | `-overwrite`: Replace any existing file when exporting | `author`: Set a username to be credited for the work |
 | /d seat<br>/d sittable | dexterity.command.seat | Toggle ability to sit on a saved display | None | `y_offset`: Y axis seat offset from display's center |
-| /d select \<label\><br>/d sel \<label\>| dexterity.command | Select a named display | None | None |
+| /d select \<label\><br>/d sel | dexterity.command | Select a named display | None | None |
 | /d tile [count]<br>/d stack | dexterity.command.tile | Clone a selection a set number of times and arrange each in a line described by x, y, and z. | None | `count`: The number of clones to add to the selection<br>`x`/`y`/`z`: Positional difference for each new clone<br>`rx`/`ry`/`rz`: Positional difference for each clone in the direction relative to selection's rotational axes |
 | /d undo<br>/d u | dexterity.command | Undo the last edit | None | `count`: The number of edits to undo |
 | /d unsave [display] | dexterity.command.save | Convert a saved display into normal block displays | None | None |
@@ -62,7 +62,7 @@ Dexterity has a built-in API that can do everything the commands can do and beyo
 DexterityAPI dexterity = Dexterity.getAPI();
 ```
 
-Generally, it is recommended to use the in-game commands to build your Dexterity displays, then use `/d save <label>` to give them a name. You can then use `DexterityAPI#getDisplay(String label)` to get a `DexterityDisplay` that you can then manipulate or add animations to. Note that the API is in beta and can may have major changes between updates.
+Generally, it is recommended to use the in-game commands to build your Dexterity displays, then use `/d save <label>` to give them a name. You can then use `DexterityAPI#getDisplay(String label)` to get a `DexterityDisplay` that you can then manipulate or add animations to. Note that the API is in beta and may have major changes between updates.
 
 See the javadocs [here](https://standardproton.github.io/dexterity_wiki/me/c7dev/dexterity/api/DexterityAPI.html)!
 
