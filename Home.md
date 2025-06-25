@@ -21,11 +21,11 @@ Each command can have parameters and flags. Parameters are formatted as `key=val
 | /d highlight<br>/d h | dexterity.command.highlight | Temporarily highlight the selection | None | None |
 | /d info<br>/d i | dexterity.command | Show the number of entities in selection | `-scale`: Show display's scale data | None |
 | /d item | dexterity.command.item | Set the item you are holding to represent the display, where the whole display can be placed like a block. | None | None |
+| /d label \<name\><br>/d save<br>/d name<br>/d rename | dexterity.command.label | Give a display a label | None | None |
 | /d list | dexterity.command.list | Show a list of all saved displays | None | `page`: Page number |
 | /d mask \<material\> | dexterity.command | Only select a specified type | `-none`: Disable the mask | None |
 | /d merge \<parent\> | dexterity.command.merge | Merge the selection into a saved display | None | None |
 | /d move<br>/d m | dexterity.command.move | Translate a display or selection to a new location | `-here`: Teleport to your location<br>`-continuous`: Do not round to the nearest block | `x`/`y`/`z`: Displacement in x, y, or z axis respectively<br>`rx`/`ry`/`rz`: Displacement in direction relative to selection's rotational axes<br>`up`/`east`/`north`/<br>`down`/`west`/`south`: Displacement in cardinal direction respectively |
-| /d label \<name\><br>/d save<br>/d name<br>/d rename | dexterity.command.label | Give a display a label | None | None |
 | /d owner<br>/d owners | dexterity.command.owner | List or edit the players that own a display | None | None |
 | /d pos1<br>/d pos2 | dexterity.command | Set position 1 or position 2 to your location | None | None |
 | /d recenter | dexterity.command.recenter | Set the center of rotation to your location. | `-continuous`: Do not round to the nearest block | None |
